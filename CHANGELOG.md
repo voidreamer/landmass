@@ -12,6 +12,12 @@
 
 - Updated to Bevy 0.19.
 
+## `landmass` 0.9.3 - 2026-10-11
+
+### Fixes
+
+- Animation links whose edge does not touch the mesh no longer disable region-connectivity checks, and regions joined through links are looked up by root region.
+
 ## `landmass` 0.9.2 - 2026-07-17
 
 ### Fixes
